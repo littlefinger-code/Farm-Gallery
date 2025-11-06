@@ -1,0 +1,641 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fff;
+  color: #333;
+  font-family: "Open Sans", sans-serif;
+}
+
+/* Navbar  */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  gap: 4rem;
+  color: #fff;
+  height: 100%;
+  /* background-color: hsl(123, 83%, 9%); */
+  padding: 1.5rem 6rem;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  gap: 4rem;
+}
+
+.navbar ul li {
+  list-style-type: none;
+}
+
+.navbar a {
+  color: #fff;
+  padding: 10px;
+  margin: 0 5px;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  border-bottom: 2px #fff solid;
+}
+
+/* HERO SECTION */
+.hero {
+  background-image: url("Farm_images/farmerhomepage.jpg");
+  height: 400px;
+  width: 100%;
+  object-fit: cover;
+  background-size: 100%;
+  background-position: center;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.overlay {
+  /* background-color: #4caf50; */
+  padding: 2rem;
+  text-align: center;
+  color: white;
+  width: 100%;
+  z-index: 1;
+  position: absolute;
+  top: 4rem;
+}
+
+.hero h1 {
+  font-size: 6rem;
+}
+
+.hero p {
+  margin: 1.5rem 0;
+  font-size: 1.2rem;
+}
+
+.btn-group {
+  margin-top: 2rem;
+}
+
+.btn {
+  padding: 0.8rem 1.5rem;
+  /* margin: 0.5rem; */
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn.green {
+  background-color: #3a563b;
+  color: white;
+}
+
+.btn.white {
+  background-color: white;
+  color: #4caf50;
+  /* border: 2px solid #4caf50; */
+}
+
+/* ABOUT SECTION */
+.about {
+  display: flex;
+  /* align-items: center; */
+  justify-content: center;
+  padding: 4rem 8rem;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.about-img {
+  width: 350px;
+  height: 300px;
+  border-radius: 20px;
+}
+
+.about-text {
+  max-width: 500px;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* IRRIGATION CARD */
+.irrigation_card {
+  align-items: center;
+  color: #4caf50;
+  padding: 3rem 8%;
+  display: grid;
+  border-radius: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(20px, 1fr));
+  gap: 1.5rem;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.crop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: #f4f4ea;
+  padding: 3rem;
+  border-radius: 1rem;
+  color: #333;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.crop img {
+  width: 30%;
+  height: 70px;
+  border-radius: 6rem;
+}
+
+/* SERVICES */
+.services {
+  text-align: center;
+  padding: 4rem 6rem;
+  background-color: #f9f9f9;
+}
+
+.services h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+/*  Grid layout fix */
+.service-boxes {
+  display: grid;
+  grid-template-columns: 3fr 3fr 3fr 3fr; /* 4 equal columns */
+  gap: 1.5rem;
+  /* padding: 1rem; */
+  /* justify-items: center;  */
+}
+
+/*  Equal height + alignment fix */
+.service-card {
+  background: #f4f4ea;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  /* display: flex; */
+  /* flex-direction: column; */
+  justify-content: space-between;
+  text-align: center;
+  /* height: 400px; */
+}
+
+/*  Equal image size */
+.service-card img {
+  width: 40%;
+  height: 80px;
+  border-radius: 2.5rem;
+}
+
+/*  Titles & button alignment */
+.service-card h3 {
+  margin: 1rem 0rem;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.service-card button {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  align-self: center;
+  width: 50%;
+  transition: background-color 0.3s ease;
+}
+
+.service-card button:hover {
+  background-color: #3d8b40;
+}
+
+/* Impact section */
+
+.impact {
+  padding: 4rem 6rem;
+}
+
+.Amount {
+  text-align: center;
+  color: #4caf50;
+  display: flex;
+  gap: 4.5rem;
+  padding: 4rem 0rem;
+}
+
+.Impact_green {
+  font-size: larger;
+  padding: 0.5rem;
+  margin: 0%;
+  white-space-collapse: collapse;
+}
+
+.navbar_logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #2e7d32;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 2rem;
+}
+
+.navbar a {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar a.active,
+.navbar a:hover {
+  color: #2e7d32;
+}
+
+/* Hero Contact Section */
+.hero-contact {
+  background-image: url("Farm_images/tractor.jpg");
+  height: 400px;
+  background-repeat: no-repeat;
+  width: 100%;
+  object-fit: cover;
+  background-size: 100%;
+  background-position: center;
+  color: #fff;
+  text-align: left;
+  padding: 8rem 6rem;
+  position: relative;
+  height: 400px;
+}
+
+.hero-contact::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.hero-content {
+  position: absolute;
+  z-index: 1;
+  max-width: 600px;
+  top: 14rem;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+/* Contact Section */
+.contact-section {
+  background-color: #f6f9f6;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.contact-form {
+  background: #fff;
+  max-width: 500px;
+  margin: 0 auto 2rem;
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.contact-form label {
+  display: block;
+  text-align: left;
+  margin-bottom: 0.3rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.contact-form textarea {
+  height: 120px;
+  resize: none;
+}
+
+.btn-submit {
+  background-color: #4caf50;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: #3d8b40;
+}
+
+/* contact Info */
+.contact-info {
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.contact-info p {
+  margin: 0.3rem 0;
+}
+
+/* learn more */
+.hero_learn {
+  background: url("Farm_images/bulldozer.webp") no-repeat center center/cover;
+  height: 400px;
+  background-repeat: no-repeat;
+  width: 100%;
+  object-fit: cover;
+  background-size: 100%;
+  background-position: center;
+  color: #fff;
+  text-align: left;
+  padding: 8rem 6rem;
+  position: relative;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.hero_learn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.hero_learn h1 {
+  color: white;
+  font-size: 2.5rem;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px 20px;
+  border-radius: 10px;
+  position: absolute;
+  z-index: 1;
+}
+
+.content {
+  padding: 4rem 5rem;
+  background-color: #fff;
+}
+
+h2 {
+  color: #1b4d3e;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+footer {
+  background-color: #eef2e0;
+  padding: 4rem 5rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+footer a {
+  text-decoration: none;
+  color: #1b4d3e;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* about */
+.nurture_section {
+  background: url("Farm_images/landscape-farm-land--6.jpg") no-repeat center
+    center/cover;
+  height: 400px;
+  background-repeat: no-repeat;
+  width: 100%;
+  object-fit: cover;
+  background-size: 100%;
+  background-position: center;
+  color: #fff;
+  text-align: left;
+  padding: 8rem 6rem;
+  position: relative;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.nurture_section h1 {
+  font-size: 3rem;
+  /* font-weight: bold; */
+}
+
+.community p {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+}
+
+.green {
+  background: #2b6b2b;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  margin-top: 1.5rem;
+  cursor: pointer;
+}
+
+.green:hover {
+  background: #1e4d1e;
+}
+
+/* Journey Section */
+.journey {
+  padding: 4rem 5rem;
+  text-align: center;
+}
+
+.journey h2 {
+  color: #2b6b2b;
+}
+
+.journey p {
+  margin: 1.5rem 0;
+}
+
+/* Mission | Vision | Values */
+.value {
+  background: #f7fdf7;
+  padding: 4rem 5rem;
+  text-align: center;
+}
+
+.missio_cards {
+  display: inline-block;
+  width: 20%;
+  background: white;
+  margin: 1%;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.missio_cards h1 {
+  color: #2b6b2b;
+  margin-bottom: 0.5rem;
+}
+
+/* Team Section */
+.our_team {
+  padding: 4rem 5%;
+  text-align: center;
+}
+
+.team_picture {
+  display: inline-block;
+  margin: 1rem;
+}
+
+figure {
+  margin: 0;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  font-weight: 600;
+  color: #2b6b2b;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 1rem 2rem;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .about {
+    flex-direction: column;
+    padding: 1rem;
+    text-align: center;
+  }
+
+  .about-img {
+    width: 100%;
+    height: auto;
+  }
+
+  .crop {
+    display: block;
+  }
+
+  .service-boxes {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .service-card {
+    width: 90%;
+  }
+
+  .contact-form {
+    width: 90%;
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 1rem 2rem;
+  }
+
+  .hero-contact {
+    padding: 5rem 2rem;
+  }
+
+  .services {
+    padding: 4rem 2rem;
+  }
+
+  .impact {
+    padding: 4rem 2rem;
+  }
+
+  .content {
+    padding: 4rem 2rem;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .irrigation_card {
+    display: block;
+  }
+
+  .irrigation_card .crop {
+    margin-top: 1rem;
+  }
+
+  .service-boxes {
+    display: grid;
+    grid-template-columns: 4fr 4fr 4fr;
+    width: 100%;
+  }
+
+  .service-card button {
+    width: 100%;
+  }
+}
